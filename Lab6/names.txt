@@ -1,0 +1,2 @@
+vispateresa.txt
+out.txt
